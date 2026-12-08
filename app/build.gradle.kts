@@ -9,7 +9,11 @@ plugins {
 
 android {
     namespace = "com.storytellerf.summer"
-    compileSdk { version = release(37) }
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 1
+        }
+    }
 
     signingConfigs {
         val signPath = System.getenv("storyteller_f_sign_path")

@@ -1,8 +1,8 @@
 # 开发指南
 
-使用 JDK 17、Android SDK platform 37，以及 Android 模拟器或 USB 连接的实体设备。Gradle Wrapper 会下载所需 Gradle 版本。
+使用 JDK 17、Android SDK Platform 37.1，以及 Android 模拟器或 USB 连接的实体设备。Gradle Wrapper 会下载所需 Gradle 版本。
 
-Ktor 3.6 使用 OkHttp 5.5，其 Android 构件要求 compileSdk 37。Ktor BOM 将 Koog 间接依赖的 content-negotiation 和 serialization 构件与传输层版本对齐。
+Compose BOM 2026.12.00 包含要求 compileSdk 37.1 的 Compose Android 构件。Ktor 3.6 使用 OkHttp 5.5，其 Android 构件要求至少 compileSdk 37。Ktor BOM 将 Koog 间接依赖的 content-negotiation 和 serialization 构件与传输层版本对齐。
 
 ```sh
 ./gradlew :app:testDebugUnitTest :app:assembleDebug :app:assembleDebugAndroidTest :app:lintDebug
