@@ -2,11 +2,6 @@ name: Build packages
 
 on:
   workflow_call:
-    inputs:
-      use-cache:
-        description: Allow dependency caches for this build
-        type: boolean
-        default: false
     secrets:
       ALIAS:
         required: false
@@ -35,7 +30,6 @@ jobs:
         uses: gradle/actions/setup-gradle@e8fca55a592a1b6a1217db26eec54c8faaf5aceb # v6.5.0
         with:
           cache-read-only: ${{ github.event_name != 'push' || github.ref != 'refs/heads/main' }}
-          cache-disabled: ${{ !inputs.use-cache }}
 
       - name: Decode signing key
         run: |
